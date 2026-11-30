@@ -1,0 +1,207 @@
+"""
+JSON API wrapper for the ML modules.
+Runs on port 5000. Called by the main FastAPI backend.
+Original app.py (HTML UI) is untouched.
+"""
+import uuid
+from flask import Flask, request, jsonify
+
+from shared_utils.preprocessing import preprocess_text
+from neuroticism_module.neuroticism_model import predict_neuroticism
+
+from chatbot.chatbot_engine import (
+    create_conversation_state,
+    start_conversation,
+    chatbot_turn,
+    generate_baseline_results,
+    recommend_exercises,
+    start_exercise_phase,
+    complete_exercise,
+    finish_exercise_phase,
+    start_reassessment,
+    begin_reassessment,
+    process_reassessment_turn,
+    compare_baseline_reassessment,
+    generate_progress_summary,
+    generate_progress_message,
+)
+
+app = Flask(__name__)
+conversation_states = {}
+
+
+# ================= TEXT ANALYSIS =================
+
+@app.route("/api/analyze", methods=["POST"])
+def api_analyze():
+    data = request.get_json(silent=True) or {}
+    text = (data.get("text") or "").strip()
+
+    if not text:
+        return jsonify({"error": "Missing 'text' field"}), 400
+
+    return jsonify({
+        "neuroticism": predict_neuroticism(text)
+    })
+
+
+# ================= CHATBOT =================
+
+def _next_question(result):
+    """Her code sometimes puts the next question under 'question' or 'next_question'."""
+    return result.get("question") or result.get("next_question")
+
+
+@app.route("/api/chatbot/start", methods=["POST"])
+def api_chatbot_start():
+    state = create_conversation_state()
+    start_result = start_conversation(state)
+    conversation_id = str(uuid.uuid4())
+    conversation_states[conversation_id] = state
+
+    return jsonify({
+        "conversation_id": conversation_id,
+        "message": start_result.get("message"),
+        "question": _next_question(start_result),
+        "phase": state.get("phase"),
+    })
+
+
+@app.route("/api/chatbot/message", methods=["POST"])
+def api_chatbot_message():
+    data = request.get_json(silent=True) or {}
+    conversation_id = data.get("conversation_id")
+    user_message = (data.get("message") or "").strip()
+
+    state = conversation_states.get(conversation_id)
+    if not state:
+        return jsonify({"error": "Conversation not found"}), 404
+
+    if not user_message:
+        return jsonify({
+            "message": "Please enter a response.",
+            "question": state.get("current_question"),
+            "phase": state.get("phase"),
+        }), 400
+
+    # -------- INITIAL ASSESSMENT --------
+    if state["phase"] == "initial_assessment":
+        result = chatbot_turn(state, user_message)
+
+        baseline = None
+        if state["phase"] == "assessment_complete":
+            baseline = generate_baseline_results(state)
+            result["baseline_results"] = baseline
+
+        return jsonify({
+            "message": result.get("message"),
+            "question": _next_question(result),
+            "phase": state.get("phase"),
+            "baseline_results": result.get("baseline_results"),
+        })
+
+    # -------- EXERCISES --------
+    elif state["phase"] == "exercises":
+        incomplete = [
+            ex for ex in state.get("recommended_exercises", [])
+            if not ex["completed"]
+        ]
+
+        if incomplete:
+            current = incomplete[0]
+            complete_exercise(state, current["dimension"])
+            remaining = [
+                ex for ex in state["recommended_exercises"]
+                if not ex["completed"]
+            ]
+            if remaining:
+                return jsonify({
+                    "message": f"Great! You've completed '{current['title']}'. Let's move to the next exercise.",
+                    "exercise": remaining[0],
+                    "phase": state.get("phase"),
+                })
+
+        finish_result = finish_exercise_phase(state)
+        return jsonify({
+            "message": finish_result.get("message"),
+            "phase": state.get("phase"),
+        })
+
+    # -------- REASSESSMENT --------
+    elif state["phase"] in ("reassessment", "reassessment_complete"):
+        if state["phase"] == "reassessment":
+            result = process_reassessment_turn(state, user_message)
+            if state["phase"] != "reassessment_complete":
+                return jsonify({
+                    "message": result.get("message"),
+                    "question": _next_question(result),
+                    "phase": state.get("phase"),
+                })
+
+        comparison = compare_baseline_reassessment(state)
+        summary = generate_progress_summary(state)
+        progress_message = generate_progress_message(state)
+
+        return jsonify({
+            "message": progress_message,
+            "phase": "reassessment_complete",
+            "comparison": comparison,
+            "summary": summary,
+        })
+
+    # -------- FALLBACK --------
+    return jsonify({
+        "message": "Let's continue.",
+        "question": state.get("current_question"),
+        "phase": state.get("phase"),
+    })
+
+
+@app.route("/api/chatbot/exercises", methods=["POST"])
+def api_chatbot_exercises():
+    data = request.get_json(silent=True) or {}
+    state = conversation_states.get(data.get("conversation_id"))
+    if not state:
+        return jsonify({"error": "Conversation not found"}), 404
+
+    recommend_exercises(state)
+    start_exercise_phase(state)
+
+    incomplete = [
+        ex for ex in state.get("recommended_exercises", [])
+        if not ex["completed"]
+    ]
+
+    return jsonify({
+        "exercises": state.get("recommended_exercises", []),
+        "current_exercise": incomplete[0] if incomplete else None,
+        "phase": state.get("phase"),
+    })
+
+
+@app.route("/api/chatbot/reassessment", methods=["POST"])
+def api_chatbot_reassessment():
+    data = request.get_json(silent=True) or {}
+    state = conversation_states.get(data.get("conversation_id"))
+    if not state:
+        return jsonify({"error": "Conversation not found"}), 404
+
+    start_reassessment(state)
+    begin_result = begin_reassessment(state)
+
+    return jsonify({
+        "message": begin_result.get("message"),
+        "question": _next_question(begin_result) or state.get("current_question"),
+        "phase": state.get("phase"),
+    })
+
+
+# ================= HEALTH =================
+
+@app.route("/api/health", methods=["GET"])
+def health():
+    return jsonify({"status": "ok", "service": "ml-api"})
+
+
+if __name__ == "__main__":
+    app.run(host="127.0.0.1", port=5000, debug=False)

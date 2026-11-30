@@ -21,7 +21,7 @@ MODEL_PATH = (
     PROJECT_ROOT
     / "neuroticism_module"
     / "mpnet_embedder"
-    / "mpnet_embedder"
+    
 )
 
 # Load the existing model locally. Do not download missing files.

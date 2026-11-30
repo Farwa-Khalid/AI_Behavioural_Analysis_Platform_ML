@@ -1,43 +1,85 @@
+
 import json
 import emoji
 from pathlib import Path
 
 
-# Locate the emoji JSON file
+# ==========================================
+# MAPPING FILE LOCATION
+# ==========================================
+
 MAPPING_FILE = (
     Path(__file__).parent / "mappings" / "emojis.json"
 )
 
 
-# Load Gen Z emoji interpretations
+# ==========================================
+# LOAD AND VALIDATE EMOJI MAPPINGS
+# ==========================================
+
 def load_emoji_map():
 
     with open(MAPPING_FILE, "r", encoding="utf-8") as file:
         data = json.load(file)
 
+    # Validate JSON structure
     if not isinstance(data, dict):
-        raise ValueError("Emoji JSON must contain an object.")
+        raise ValueError(
+            "Emoji JSON must contain an object."
+        )
+
+    # Validate individual emoji mappings
+    for emoji_character, meanings in data.items():
+
+        if (
+            not isinstance(emoji_character, str)
+            or not emoji_character.strip()
+        ):
+            raise ValueError(
+                "Invalid emoji key in JSON."
+            )
+
+        if (
+            not isinstance(meanings, list)
+            or not meanings
+            or not all(
+                isinstance(item, str) and item.strip()
+                for item in meanings
+            )
+        ):
+            raise ValueError(
+                f"Invalid or empty interpretations for emoji: "
+                f"{emoji_character}"
+            )
 
     return data
 
 
+# Load mappings once when module is imported
 GENZ_MAP = load_emoji_map()
 
 
-# Detect emojis in text
+# ==========================================
+# DETECT EMOJIS IN TEXT
+# ==========================================
+
 def detect_emojis(text):
 
     if not isinstance(text, str):
-        raise TypeError("Input must be a string.")
+        raise TypeError(
+            "Input must be a string."
+        )
 
     detected_emojis = []
 
+    # Find all emojis in the input text
     emoji_matches = emoji.emoji_list(text)
 
     for match in emoji_matches:
 
         emoji_character = match["emoji"]
 
+        # Get standard Unicode description
         shortcode = emoji.demojize(
             emoji_character,
             language="en"
@@ -47,21 +89,30 @@ def detect_emojis(text):
             shortcode.strip(":").replace("_", " ")
         )
 
+        # Get custom Gen Z interpretations
         genz_meanings = GENZ_MAP.get(
             emoji_character,
             []
         )
 
         detected_emojis.append({
+
             "emoji": emoji_character,
+
             "shortcode": shortcode,
+
             "standard_meaning": standard_meaning,
+
             "genz_interpretations": genz_meanings,
+
             "start": match["match_start"],
+
             "end": match["match_end"]
+
         })
 
     return detected_emojis
+
 
 
 # GENZ_EMOJI_MAP = {

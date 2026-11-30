@@ -1,20 +1,200 @@
-﻿{"id":"EV01","text":"That joke was so funny, I couldn't stop laughing ðŸ˜‚","gold_labels":["amusement"],"split":"validation","category":"humour"}
-{"id":"EV02","text":"I'm genuinely excited about my graduation tomorrow!","gold_labels":["excitement","joy"],"split":"validation","category":"positive"}
-{"id":"EV03","text":"I feel completely alone since everyone moved away.","gold_labels":["sadness","grief"],"split":"validation","category":"sadness"}
-{"id":"EV04","text":"This deadline is stressing me out and I don't know where to start ðŸ˜­","gold_labels":["nervousness","fear"],"split":"validation","category":"stress"}
-{"id":"EV05","text":"Bro, that outfit is fire ðŸ”¥","gold_labels":["admiration","approval"],"split":"validation","category":"slang_positive"}
-{"id":"EV06","text":"I can't believe you remembered my birthday. Thank you so much!","gold_labels":["gratitude","joy"],"split":"validation","category":"gratitude"}
-{"id":"EV07","text":"I'm not sure what you mean. Could you explain it again?","gold_labels":["confusion","curiosity"],"split":"validation","category":"neutral_question"}
-{"id":"EV08","text":"That was such a rude thing to say. I'm really annoyed.","gold_labels":["annoyance","anger"],"split":"validation","category":"negative"}
-{"id":"EV09","text":"Lowkey, I'm worried about the results of my interview.","gold_labels":["nervousness","fear"],"split":"validation","category":"slang_stress"}
-{"id":"EV10","text":"Everything is finally working out. I feel so relieved!","gold_labels":["relief","joy"],"split":"validation","category":"relief"}
-{"id":"EV11","text":"LMAO, I just watched that video three times ðŸ˜‚ðŸ’€","gold_labels":["amusement"],"split":"test","category":"humour_emoji"}
-{"id":"EV12","text":"I miss my old friends and the memories we shared.","gold_labels":["sadness","grief"],"split":"test","category":"sadness"}
-{"id":"EV13","text":"No cap, you absolutely nailed that presentation!","gold_labels":["admiration","approval"],"split":"test","category":"slang_positive"}
-{"id":"EV14","text":"I have three assignments due tonight and I'm panicking.","gold_labels":["fear","nervousness"],"split":"test","category":"academic_stress"}
-{"id":"EV15","text":"What an amazing surprise! I never expected this!","gold_labels":["surprise","joy"],"split":"test","category":"surprise"}
-{"id":"EV16","text":"I feel terrible for forgetting to call you. I'm sorry.","gold_labels":["remorse","sadness"],"split":"test","category":"remorse"}
-{"id":"EV17","text":"The instructions are clear, and I understand what I need to do.","gold_labels":["neutral"],"split":"test","category":"neutral"}
-{"id":"EV18","text":"Please don't give up. I care about you and I'm here for you.","gold_labels":["caring","love"],"split":"test","category":"support"}
-{"id":"EV19","text":"That plan makes no sense, and I strongly disagree with it.","gold_labels":["disapproval","annoyance"],"split":"test","category":"disagreement"}
-{"id":"EV20","text":"I really hope things get better next week. Stay positive!","gold_labels":["optimism"],"split":"test","category":"optimism"}
+{"id": "EV01", "text": "That joke was so funny, I couldn't stop laughing 😂", "gold_labels": ["amusement"], "split": "validation", "category": "humour"}
+{"id": "EV02", "text": "I'm genuinely excited about my graduation tomorrow!", "gold_labels": ["excitement", "joy"], "split": "validation", "category": "positive"}
+{"id": "EV03", "text": "I feel completely alone since everyone moved away.", "gold_labels": ["sadness", "grief"], "split": "validation", "category": "sadness"}
+{"id": "EV04", "text": "This deadline is stressing me out and I don't know where to start", "gold_labels": ["nervousness", "fear"], "split": "validation", "category": "stress"}
+{"id": "EV05", "text": "Bro, that outfit is fire 🔥", "gold_labels": ["admiration", "approval"], "split": "validation", "category": "slang_positive"}
+{"id": "EV06", "text": "I can't believe you remembered my birthday. Thank you so much!", "gold_labels": ["gratitude", "joy"], "split": "validation", "category": "gratitude"}
+{"id": "EV07", "text": "I'm not sure what you mean. Could you explain it again?", "gold_labels": ["confusion", "curiosity"], "split": "validation", "category": "neutral_question"}
+{"id": "EV08", "text": "That was such a rude thing to say. I'm really annoyed.", "gold_labels": ["annoyance", "anger"], "split": "validation", "category": "negative"}
+{"id": "EV09", "text": "Lowkey, I'm worried about the results of my interview.", "gold_labels": ["nervousness", "fear"], "split": "validation", "category": "slang_stress"}
+{"id": "EV10", "text": "Everything is finally working out. I feel so relieved!", "gold_labels": ["relief", "joy"], "split": "validation", "category": "relief"}
+{"id": "EV11", "text": "LMAO, I just watched that video three times 😂💀", "gold_labels": ["amusement"], "split": "test", "category": "humour_emoji"}
+{"id": "EV12", "text": "I miss my old friends and the memories we shared.", "gold_labels": ["sadness", "grief"], "split": "test", "category": "sadness"}
+{"id": "EV13", "text": "No cap, you absolutely nailed that presentation!", "gold_labels": ["admiration", "approval"], "split": "test", "category": "slang_positive"}
+{"id": "EV14", "text": "I have three assignments due tonight and I'm panicking.", "gold_labels": ["fear", "nervousness"], "split": "test", "category": "academic_stress"}
+{"id": "EV15", "text": "What an amazing surprise! I never expected this!", "gold_labels": ["surprise", "joy"], "split": "test", "category": "surprise"}
+{"id": "EV16", "text": "I feel terrible for forgetting to call you. I'm sorry.", "gold_labels": ["remorse", "sadness"], "split": "test", "category": "remorse"}
+{"id": "EV17", "text": "The instructions are clear, and I understand what I need to do.", "gold_labels": ["neutral"], "split": "test", "category": "neutral"}
+{"id": "EV18", "text": "Please don't give up. I care about you and I'm here for you.", "gold_labels": ["caring", "love"], "split": "test", "category": "support"}
+{"id": "EV19", "text": "That plan makes no sense, and I strongly disagree with it.", "gold_labels": ["disapproval", "annoyance"], "split": "test", "category": "disagreement"}
+{"id": "EV20", "text": "I really hope things get better next week. Stay positive!", "gold_labels": ["optimism"], "split": "test", "category": "optimism"}
+{"id": "EV21", "text": "That fit is immaculate, you ate and left no crumbs.", "gold_labels": ["admiration", "approval"], "split": "validation", "category": "slang"}
+{"id": "EV22", "text": "I'm so cooked if the professor checks attendance today.", "gold_labels": ["fear", "nervousness"], "split": "validation", "category": "slang"}
+{"id": "EV23", "text": "This playlist is a whole vibe, no cap.", "gold_labels": ["joy", "approval"], "split": "validation", "category": "slang"}
+{"id": "EV24", "text": "Not gonna lie, that ending was mid.", "gold_labels": ["disappointment"], "split": "validation", "category": "slang"}
+{"id": "EV25", "text": "She understood the assignment, period.", "gold_labels": ["admiration", "approval"], "split": "validation", "category": "slang"}
+{"id": "EV26", "text": "I'm dead, that group chat message was unreal.", "gold_labels": ["amusement"], "split": "validation", "category": "slang"}
+{"id": "EV27", "text": "Bro really thought he could finish the project in ten minutes.", "gold_labels": ["amusement", "disapproval"], "split": "validation", "category": "slang"}
+{"id": "EV28", "text": "I'm lowkey proud of how far I've come.", "gold_labels": ["pride", "joy"], "split": "validation", "category": "slang"}
+{"id": "EV29", "text": "That comeback was savage, I'm crying.", "gold_labels": ["amusement"], "split": "validation", "category": "slang"}
+{"id": "EV30", "text": "The new update is giving me the ick.", "gold_labels": ["disgust", "annoyance"], "split": "validation", "category": "slang"}
+{"id": "EV31", "text": "I'm down bad for this band's new album.", "gold_labels": ["desire", "admiration"], "split": "validation", "category": "slang"}
+{"id": "EV32", "text": "This exam is not it; I'm actually terrified.", "gold_labels": ["fear", "nervousness"], "split": "validation", "category": "slang"}
+{"id": "EV33", "text": "Huge W for the whole team today.", "gold_labels": ["joy", "admiration"], "split": "validation", "category": "slang"}
+{"id": "EV34", "text": "That comment was out of pocket and unnecessary.", "gold_labels": ["annoyance", "disapproval"], "split": "validation", "category": "slang"}
+{"id": "EV35", "text": "I'm shook that they picked my design.", "gold_labels": ["surprise", "excitement"], "split": "validation", "category": "slang"}
+{"id": "EV36", "text": "The food was bussin; I need that recipe.", "gold_labels": ["joy", "desire"], "split": "test", "category": "slang"}
+{"id": "EV37", "text": "I can't even, that was so wholesome.", "gold_labels": ["love", "admiration"], "split": "test", "category": "slang"}
+{"id": "EV38", "text": "My laptop crashed again. I'm so done.", "gold_labels": ["annoyance", "disappointment"], "split": "test", "category": "slang"}
+{"id": "EV39", "text": "It's giving main-character energy, honestly.", "gold_labels": ["admiration", "amusement"], "split": "test", "category": "slang"}
+{"id": "EV40", "text": "I'm trying to lock in, but my phone keeps distracting me.", "gold_labels": ["annoyance"], "split": "test", "category": "slang"}
+{"id": "EV41", "text": "That explanation finally clicked for me.", "gold_labels": ["realization", "relief"], "split": "test", "category": "slang"}
+{"id": "EV42", "text": "Big yikes, I sent the message to the wrong group.", "gold_labels": ["embarrassment", "fear"], "split": "test", "category": "slang"}
+{"id": "EV43", "text": "This deadline got hands; I'm stressed.", "gold_labels": ["nervousness", "fear"], "split": "test", "category": "slang"}
+{"id": "EV44", "text": "Your presentation was fire, genuinely impressive.", "gold_labels": ["admiration", "approval"], "split": "test", "category": "slang"}
+{"id": "EV45", "text": "I'm salty that my team lost in the final minute.", "gold_labels": ["disappointment", "annoyance"], "split": "test", "category": "slang"}
+{"id": "EV46", "text": "That tiny kitten is too cute, I'm obsessed.", "gold_labels": ["love", "joy"], "split": "test", "category": "slang"}
+{"id": "EV47", "text": "Respectfully, that suggestion makes zero sense.", "gold_labels": ["disapproval"], "split": "test", "category": "slang"}
+{"id": "EV48", "text": "I'm hyped for the concert this weekend.", "gold_labels": ["excitement", "joy"], "split": "test", "category": "slang"}
+{"id": "EV49", "text": "The whole situation feels sus to me.", "gold_labels": ["confusion", "disapproval"], "split": "test", "category": "slang"}
+{"id": "EV50", "text": "She came through when everyone else disappeared. Real one.", "gold_labels": ["gratitude", "love"], "split": "test", "category": "slang"}
+{"id": "EV51", "text": "I finally passed the course 😭❤️", "gold_labels": ["joy", "relief"], "split": "validation", "category": "emoji"}
+{"id": "EV52", "text": "Another meeting that could have been an email 🙄", "gold_labels": ["annoyance"], "split": "validation", "category": "emoji"}
+{"id": "EV53", "text": "I got the internship offer!!! 🥳🎉", "gold_labels": ["excitement", "joy"], "split": "validation", "category": "emoji"}
+{"id": "EV54", "text": "The results are out and I'm scared to open them 😰", "gold_labels": ["fear", "nervousness"], "split": "validation", "category": "emoji"}
+{"id": "EV55", "text": "You remembered the little details 🥹", "gold_labels": ["gratitude", "love"], "split": "validation", "category": "emoji"}
+{"id": "EV56", "text": "That plot twist caught me completely off guard 😳", "gold_labels": ["surprise"], "split": "validation", "category": "emoji"}
+{"id": "EV57", "text": "I dropped my phone in the sink again 🤦", "gold_labels": ["embarrassment", "annoyance"], "split": "validation", "category": "emoji"}
+{"id": "EV58", "text": "This puppy made my entire day 🥰", "gold_labels": ["love", "joy"], "split": "validation", "category": "emoji"}
+{"id": "EV59", "text": "I studied all night and still failed 😞", "gold_labels": ["sadness", "disappointment"], "split": "validation", "category": "emoji"}
+{"id": "EV60", "text": "The joke was so bad that it became funny 😂", "gold_labels": ["amusement"], "split": "validation", "category": "emoji"}
+{"id": "EV61", "text": "I can't believe they cancelled the trip 😭", "gold_labels": ["sadness", "disappointment"], "split": "validation", "category": "emoji"}
+{"id": "EV62", "text": "Finally finished the report 😮‍💨", "gold_labels": ["relief"], "split": "validation", "category": "emoji"}
+{"id": "EV63", "text": "That was incredibly rude 😡", "gold_labels": ["anger", "annoyance"], "split": "validation", "category": "emoji"}
+{"id": "EV64", "text": "Sending you all the good luck 🍀", "gold_labels": ["optimism", "caring"], "split": "validation", "category": "emoji"}
+{"id": "EV65", "text": "Wait, you did WHAT? 😲", "gold_labels": ["surprise", "confusion"], "split": "validation", "category": "emoji"}
+{"id": "EV66", "text": "I miss those summer evenings 🌧️", "gold_labels": ["sadness", "grief"], "split": "test", "category": "emoji"}
+{"id": "EV67", "text": "This is exactly what I wanted 🥹✨", "gold_labels": ["joy", "gratitude"], "split": "test", "category": "emoji"}
+{"id": "EV68", "text": "I have no idea what is happening here 🤔", "gold_labels": ["confusion", "curiosity"], "split": "test", "category": "emoji"}
+{"id": "EV69", "text": "The deadline is tomorrow and my work is unfinished 💀", "gold_labels": ["fear", "nervousness"], "split": "test", "category": "emoji"}
+{"id": "EV70", "text": "Your kindness means more than you know ❤️", "gold_labels": ["love", "gratitude"], "split": "test", "category": "emoji"}
+{"id": "EV71", "text": "I spilled coffee on my assignment five minutes before class 😭", "gold_labels": ["embarrassment", "annoyance"], "split": "test", "category": "emoji"}
+{"id": "EV72", "text": "That performance gave me chills 🤩", "gold_labels": ["admiration", "excitement"], "split": "test", "category": "emoji"}
+{"id": "EV73", "text": "I should not have said that 😬", "gold_labels": ["remorse", "embarrassment"], "split": "test", "category": "emoji"}
+{"id": "EV74", "text": "The team finally won the championship 🏆", "gold_labels": ["joy", "pride"], "split": "test", "category": "emoji"}
+{"id": "EV75", "text": "I am so tired of this argument 😤", "gold_labels": ["annoyance", "anger"], "split": "test", "category": "emoji"}
+{"id": "EV76", "text": "A stranger paid for my coffee today 🥺", "gold_labels": ["gratitude", "surprise"], "split": "test", "category": "emoji"}
+{"id": "EV77", "text": "The room was completely silent after that comment 😶", "gold_labels": ["embarrassment"], "split": "test", "category": "emoji"}
+{"id": "EV78", "text": "I hope everything works out for you 🤞", "gold_labels": ["optimism", "caring"], "split": "test", "category": "emoji"}
+{"id": "EV79", "text": "I just found the missing file!!! 😅", "gold_labels": ["relief", "excitement"], "split": "test", "category": "emoji"}
+{"id": "EV80", "text": "That was not what I expected at all 😐", "gold_labels": ["disappointment", "surprise"], "split": "test", "category": "emoji"}
+{"id": "EV81", "text": "My calendar is just a list of things I am avoiding.", "gold_labels": ["amusement"], "split": "validation", "category": "humour"}
+{"id": "EV82", "text": "I asked my computer for a break and it froze.", "gold_labels": ["amusement"], "split": "validation", "category": "humour"}
+{"id": "EV83", "text": "Great, another password I will forget by tomorrow.", "gold_labels": ["annoyance", "amusement"], "split": "validation", "category": "humour"}
+{"id": "EV84", "text": "I love deadlines, especially the sound they make as they pass.", "gold_labels": ["amusement"], "split": "validation", "category": "humour"}
+{"id": "EV85", "text": "My cooking is so advanced even the smoke alarm gives feedback.", "gold_labels": ["amusement"], "split": "validation", "category": "humour"}
+{"id": "EV86", "text": "Fantastic weather for staying indoors, said nobody ever.", "gold_labels": ["disapproval", "annoyance"], "split": "validation", "category": "humour"}
+{"id": "EV87", "text": "I tried to be productive, but my bed had other plans.", "gold_labels": ["amusement"], "split": "validation", "category": "humour"}
+{"id": "EV88", "text": "That tutorial was so confusing it deserves an award.", "gold_labels": ["confusion", "amusement"], "split": "validation", "category": "humour"}
+{"id": "EV89", "text": "My budget and my shopping cart are no longer on speaking terms.", "gold_labels": ["amusement"], "split": "validation", "category": "humour"}
+{"id": "EV90", "text": "Sure, I totally enjoy waiting forty minutes for a bus.", "gold_labels": ["annoyance"], "split": "validation", "category": "humour"}
+{"id": "EV91", "text": "The printer works perfectly whenever nobody needs it.", "gold_labels": ["annoyance", "amusement"], "split": "validation", "category": "humour"}
+{"id": "EV92", "text": "I am fluent in three languages: English, sarcasm, and typos.", "gold_labels": ["amusement", "pride"], "split": "validation", "category": "humour"}
+{"id": "EV93", "text": "The group project has one group and several mysteries.", "gold_labels": ["amusement", "annoyance"], "split": "validation", "category": "humour"}
+{"id": "EV94", "text": "I cleaned my desk by moving everything onto the chair.", "gold_labels": ["amusement"], "split": "validation", "category": "humour"}
+{"id": "EV95", "text": "That was a bold choice for someone with no plan.", "gold_labels": ["amusement", "disapproval"], "split": "validation", "category": "humour"}
+{"id": "EV96", "text": "My alarm clock and I are in a toxic relationship.", "gold_labels": ["amusement", "annoyance"], "split": "test", "category": "humour"}
+{"id": "EV97", "text": "I opened the textbook and immediately needed a snack.", "gold_labels": ["amusement"], "split": "test", "category": "humour"}
+{"id": "EV98", "text": "The Wi-Fi disappeared right when I needed to submit.", "gold_labels": ["annoyance", "disappointment"], "split": "test", "category": "humour"}
+{"id": "EV99", "text": "I would explain the joke, but it might need technical support.", "gold_labels": ["amusement"], "split": "test", "category": "humour"}
+{"id": "EV100", "text": "Nothing says confidence like pretending you understood the question.", "gold_labels": ["amusement", "embarrassment"], "split": "test", "category": "humour"}
+{"id": "EV101", "text": "The meeting could have been a message, and the message could have been silence.", "gold_labels": ["annoyance", "amusement"], "split": "test", "category": "humour"}
+{"id": "EV102", "text": "I ran out of storage while taking a screenshot of the storage warning.", "gold_labels": ["amusement"], "split": "test", "category": "humour"}
+{"id": "EV103", "text": "My plants are thriving under the care of my calendar reminders.", "gold_labels": ["amusement", "pride"], "split": "test", "category": "humour"}
+{"id": "EV104", "text": "That plan is held together by hope and three paper clips.", "gold_labels": ["amusement", "nervousness"], "split": "test", "category": "humour"}
+{"id": "EV105", "text": "I have reached the age where a cancelled plan feels like a gift.", "gold_labels": ["relief", "amusement"], "split": "test", "category": "humour"}
+{"id": "EV106", "text": "The recipe said ten minutes, so naturally it took an hour.", "gold_labels": ["annoyance", "amusement"], "split": "test", "category": "humour"}
+{"id": "EV107", "text": "I am not procrastinating; I am letting the idea mature.", "gold_labels": ["amusement"], "split": "test", "category": "humour"}
+{"id": "EV108", "text": "The elevator music had more plot development than the film.", "gold_labels": ["amusement", "disappointment"], "split": "test", "category": "humour"}
+{"id": "EV109", "text": "My phone battery has more commitment issues than I do.", "gold_labels": ["amusement"], "split": "test", "category": "humour"}
+{"id": "EV110", "text": "I waved back at someone who was waving to the person behind me.", "gold_labels": ["embarrassment", "amusement"], "split": "test", "category": "humour"}
+{"id": "EV111", "text": "I feel lucky to have people who support my goals.", "gold_labels": ["gratitude", "joy"], "split": "validation", "category": "positive"}
+{"id": "EV112", "text": "We worked hard and delivered a result we can be proud of.", "gold_labels": ["pride", "admiration"], "split": "validation", "category": "positive"}
+{"id": "EV113", "text": "I am looking forward to starting this new chapter.", "gold_labels": ["optimism", "excitement"], "split": "validation", "category": "positive"}
+{"id": "EV114", "text": "Your advice helped me see the problem differently.", "gold_labels": ["gratitude", "realization"], "split": "validation", "category": "positive"}
+{"id": "EV115", "text": "I finally understand the topic after practicing all week.", "gold_labels": ["relief", "joy"], "split": "validation", "category": "positive"}
+{"id": "EV116", "text": "Watching my little brother succeed makes me so happy.", "gold_labels": ["love", "joy"], "split": "validation", "category": "positive"}
+{"id": "EV117", "text": "I am grateful for the chance to learn from this experience.", "gold_labels": ["gratitude", "optimism"], "split": "validation", "category": "positive"}
+{"id": "EV118", "text": "The whole team showed incredible dedication.", "gold_labels": ["admiration", "approval"], "split": "validation", "category": "positive"}
+{"id": "EV119", "text": "I feel confident about presenting my research tomorrow.", "gold_labels": ["pride", "optimism"], "split": "validation", "category": "positive"}
+{"id": "EV120", "text": "This is the best news I have received all month.", "gold_labels": ["joy", "excitement"], "split": "validation", "category": "positive"}
+{"id": "EV121", "text": "I am proud that I kept going when things got difficult.", "gold_labels": ["pride", "relief"], "split": "validation", "category": "positive"}
+{"id": "EV122", "text": "Your message arrived exactly when I needed encouragement.", "gold_labels": ["gratitude", "caring"], "split": "validation", "category": "positive"}
+{"id": "EV123", "text": "I cannot wait to see what we build together.", "gold_labels": ["excitement", "optimism"], "split": "validation", "category": "positive"}
+{"id": "EV124", "text": "The garden is finally blooming after weeks of care.", "gold_labels": ["joy", "pride"], "split": "validation", "category": "positive"}
+{"id": "EV125", "text": "I appreciate how patiently you explained everything.", "gold_labels": ["gratitude", "admiration"], "split": "validation", "category": "positive"}
+{"id": "EV126", "text": "Today reminded me that small progress still matters.", "gold_labels": ["realization", "optimism"], "split": "test", "category": "positive"}
+{"id": "EV127", "text": "I feel peaceful knowing the work is complete.", "gold_labels": ["relief"], "split": "test", "category": "positive"}
+{"id": "EV128", "text": "It means a lot that you trusted me with this responsibility.", "gold_labels": ["gratitude", "pride"], "split": "test", "category": "positive"}
+{"id": "EV129", "text": "I am delighted that everyone enjoyed the event.", "gold_labels": ["joy", "excitement"], "split": "test", "category": "positive"}
+{"id": "EV130", "text": "The scholarship gives me hope for the future.", "gold_labels": ["optimism", "gratitude"], "split": "test", "category": "positive"}
+{"id": "EV131", "text": "I admire how calmly she handled the difficult situation.", "gold_labels": ["admiration"], "split": "test", "category": "positive"}
+{"id": "EV132", "text": "We solved the issue together, and that feels wonderful.", "gold_labels": ["joy", "pride"], "split": "test", "category": "positive"}
+{"id": "EV133", "text": "I am thankful for another opportunity to try.", "gold_labels": ["gratitude", "optimism"], "split": "test", "category": "positive"}
+{"id": "EV134", "text": "The feedback was encouraging and gave me new motivation.", "gold_labels": ["optimism", "excitement"], "split": "test", "category": "positive"}
+{"id": "EV135", "text": "Seeing my family together makes me feel at home.", "gold_labels": ["love", "joy"], "split": "test", "category": "positive"}
+{"id": "EV136", "text": "I am pleased with the progress I made this semester.", "gold_labels": ["joy", "pride"], "split": "test", "category": "positive"}
+{"id": "EV137", "text": "That thoughtful gesture made me feel appreciated.", "gold_labels": ["gratitude", "love"], "split": "test", "category": "positive"}
+{"id": "EV138", "text": "I feel hopeful because there are several paths forward.", "gold_labels": ["optimism"], "split": "test", "category": "positive"}
+{"id": "EV139", "text": "The audience applauded, and I felt genuinely proud.", "gold_labels": ["pride", "joy"], "split": "test", "category": "positive"}
+{"id": "EV140", "text": "I am excited to meet the people joining our project.", "gold_labels": ["excitement", "curiosity"], "split": "test", "category": "positive"}
+{"id": "EV141", "text": "I keep replaying the argument and wishing I had stayed calm.", "gold_labels": ["remorse", "sadness"], "split": "validation", "category": "negative"}
+{"id": "EV142", "text": "The constant criticism is making me lose confidence.", "gold_labels": ["sadness", "disappointment"], "split": "validation", "category": "negative"}
+{"id": "EV143", "text": "I am frightened that I might let everyone down.", "gold_labels": ["fear", "nervousness"], "split": "validation", "category": "negative"}
+{"id": "EV144", "text": "It hurts that my closest friend stopped replying.", "gold_labels": ["sadness", "grief"], "split": "validation", "category": "negative"}
+{"id": "EV145", "text": "I am frustrated because the same problem keeps happening.", "gold_labels": ["annoyance", "disappointment"], "split": "validation", "category": "negative"}
+{"id": "EV146", "text": "That comment was cruel and completely unnecessary.", "gold_labels": ["anger", "disapproval"], "split": "validation", "category": "negative"}
+{"id": "EV147", "text": "I regret ignoring the warning signs.", "gold_labels": ["remorse", "realization"], "split": "validation", "category": "negative"}
+{"id": "EV148", "text": "I feel embarrassed about what I said in front of everyone.", "gold_labels": ["embarrassment", "remorse"], "split": "validation", "category": "negative"}
+{"id": "EV149", "text": "The unfair decision left the entire team disappointed.", "gold_labels": ["disappointment", "anger"], "split": "validation", "category": "negative"}
+{"id": "EV150", "text": "I worry that I am not prepared for tomorrow's interview.", "gold_labels": ["nervousness", "fear"], "split": "validation", "category": "negative"}
+{"id": "EV151", "text": "It is upsetting to see someone being treated unfairly.", "gold_labels": ["anger", "sadness"], "split": "validation", "category": "negative"}
+{"id": "EV152", "text": "I cannot stop thinking about the opportunity I missed.", "gold_labels": ["disappointment", "sadness"], "split": "validation", "category": "negative"}
+{"id": "EV153", "text": "The uncertainty about my results is keeping me awake.", "gold_labels": ["nervousness", "fear"], "split": "validation", "category": "negative"}
+{"id": "EV154", "text": "I feel guilty for not being there when they needed me.", "gold_labels": ["remorse", "sadness"], "split": "validation", "category": "negative"}
+{"id": "EV155", "text": "The smell from the spoiled food made me feel sick.", "gold_labels": ["disgust"], "split": "validation", "category": "negative"}
+{"id": "EV156", "text": "I am angry that my work was presented without credit.", "gold_labels": ["anger", "disapproval"], "split": "test", "category": "negative"}
+{"id": "EV157", "text": "It is disappointing when promises are repeatedly broken.", "gold_labels": ["disappointment", "annoyance"], "split": "test", "category": "negative"}
+{"id": "EV158", "text": "I felt ignored throughout the entire conversation.", "gold_labels": ["sadness", "annoyance"], "split": "test", "category": "negative"}
+{"id": "EV159", "text": "I am scared that the situation will get worse.", "gold_labels": ["fear", "nervousness"], "split": "test", "category": "negative"}
+{"id": "EV160", "text": "The news about the accident left me heartbroken.", "gold_labels": ["grief", "sadness"], "split": "test", "category": "negative"}
+{"id": "EV161", "text": "I dislike how dismissively they treated the new student.", "gold_labels": ["disapproval", "anger"], "split": "test", "category": "negative"}
+{"id": "EV162", "text": "I feel overwhelmed by all the responsibilities at once.", "gold_labels": ["nervousness", "fear"], "split": "test", "category": "negative"}
+{"id": "EV163", "text": "I should have listened instead of interrupting everyone.", "gold_labels": ["remorse"], "split": "test", "category": "negative"}
+{"id": "EV164", "text": "The spoiled milk had a revolting smell.", "gold_labels": ["disgust"], "split": "test", "category": "negative"}
+{"id": "EV165", "text": "I am annoyed that nobody told me about the schedule change.", "gold_labels": ["annoyance", "disappointment"], "split": "test", "category": "negative"}
+{"id": "EV166", "text": "Losing that old photograph brought back painful memories.", "gold_labels": ["grief", "sadness"], "split": "test", "category": "negative"}
+{"id": "EV167", "text": "I am nervous about speaking in front of a large audience.", "gold_labels": ["nervousness", "fear"], "split": "test", "category": "negative"}
+{"id": "EV168", "text": "It was humiliating to have my mistake read aloud.", "gold_labels": ["embarrassment", "sadness"], "split": "test", "category": "negative"}
+{"id": "EV169", "text": "I strongly disapprove of taking credit for another person's work.", "gold_labels": ["disapproval", "anger"], "split": "test", "category": "negative"}
+{"id": "EV170", "text": "I feel disappointed in myself for giving up too early.", "gold_labels": ["disappointment", "remorse"], "split": "test", "category": "negative"}
+{"id": "EV171", "text": "The library closes at six o'clock on weekdays.", "gold_labels": ["neutral"], "split": "validation", "category": "neutral"}
+{"id": "EV172", "text": "Could you tell me which room the workshop is in?", "gold_labels": ["curiosity"], "split": "validation", "category": "neutral"}
+{"id": "EV173", "text": "The package contains two notebooks and a blue pen.", "gold_labels": ["neutral"], "split": "validation", "category": "neutral"}
+{"id": "EV174", "text": "I have not decided which topic to choose yet.", "gold_labels": ["confusion"], "split": "validation", "category": "neutral"}
+{"id": "EV175", "text": "The train leaves from platform number four.", "gold_labels": ["neutral"], "split": "validation", "category": "neutral"}
+{"id": "EV176", "text": "There are several ways to solve this equation.", "gold_labels": ["neutral"], "split": "validation", "category": "neutral"}
+{"id": "EV177", "text": "Do we need to submit the form before Friday?", "gold_labels": ["curiosity"], "split": "validation", "category": "neutral"}
+{"id": "EV178", "text": "I read the instructions but I am unsure about step three.", "gold_labels": ["confusion"], "split": "validation", "category": "neutral"}
+{"id": "EV179", "text": "The meeting agenda lists five discussion points.", "gold_labels": ["neutral"], "split": "validation", "category": "neutral"}
+{"id": "EV180", "text": "I wonder whether the website supports mobile devices.", "gold_labels": ["curiosity"], "split": "validation", "category": "neutral"}
+{"id": "EV181", "text": "The report includes figures from the previous quarter.", "gold_labels": ["neutral"], "split": "validation", "category": "neutral"}
+{"id": "EV182", "text": "I have not formed an opinion about the proposal.", "gold_labels": ["neutral"], "split": "validation", "category": "neutral"}
+{"id": "EV183", "text": "What does this abbreviation stand for in the document?", "gold_labels": ["curiosity"], "split": "validation", "category": "neutral"}
+{"id": "EV184", "text": "The blue folder is on the second shelf.", "gold_labels": ["neutral"], "split": "validation", "category": "neutral"}
+{"id": "EV185", "text": "I am checking whether the file uploaded successfully.", "gold_labels": ["neutral"], "split": "validation", "category": "neutral"}
+{"id": "EV186", "text": "There may be another explanation for the unexpected result.", "gold_labels": ["curiosity"], "split": "test", "category": "neutral"}
+{"id": "EV187", "text": "The class begins after the morning announcement.", "gold_labels": ["neutral"], "split": "test", "category": "neutral"}
+{"id": "EV188", "text": "I cannot tell which version is the most recent.", "gold_labels": ["confusion"], "split": "test", "category": "neutral"}
+{"id": "EV189", "text": "The instructions mention a maximum length of two pages.", "gold_labels": ["neutral"], "split": "test", "category": "neutral"}
+{"id": "EV190", "text": "Could you clarify what you mean by the final requirement?", "gold_labels": ["confusion", "curiosity"], "split": "test", "category": "neutral"}
+{"id": "EV191", "text": "The application asks for an email address and a password.", "gold_labels": ["neutral"], "split": "test", "category": "neutral"}
+{"id": "EV192", "text": "I am comparing the two schedules before choosing one.", "gold_labels": ["neutral"], "split": "test", "category": "neutral"}
+{"id": "EV193", "text": "Which dataset was used for the first experiment?", "gold_labels": ["curiosity"], "split": "test", "category": "neutral"}
+{"id": "EV194", "text": "The office moved to a different floor last month.", "gold_labels": ["neutral"], "split": "test", "category": "neutral"}
+{"id": "EV195", "text": "I am not sure whether this message refers to today's meeting.", "gold_labels": ["confusion"], "split": "test", "category": "neutral"}
+{"id": "EV196", "text": "The chart displays monthly totals for the current year.", "gold_labels": ["neutral"], "split": "test", "category": "neutral"}
+{"id": "EV197", "text": "Is the optional reading included in the assessment?", "gold_labels": ["curiosity"], "split": "test", "category": "neutral"}
+{"id": "EV198", "text": "The document has a title, an introduction, and three sections.", "gold_labels": ["neutral"], "split": "test", "category": "neutral"}
+{"id": "EV199", "text": "I need more information before I can answer that question.", "gold_labels": ["confusion"], "split": "test", "category": "neutral"}
+{"id": "EV200", "text": "The next bus is scheduled to arrive in twelve minutes.", "gold_labels": ["neutral"], "split": "test", "category": "neutral"}

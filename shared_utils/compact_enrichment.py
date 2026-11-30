@@ -1,69 +1,90 @@
 
+import re
+
 from shared_utils.enrichment import generate_enriched_text
 
 
+# ==========================================
+# ACADEMIC STRESS KEYWORDS
+# ==========================================
+
+STRESS_KEYWORDS = {
+    "exam", "exams",
+    "test", "tests",
+    "assignment", "assignments",
+    "deadline", "deadlines",
+    "homework",
+    "studying", "study"
+}
+
+
+# ==========================================
+# HELPER: FIND KEYWORDS IN ORIGINAL TEXT
+# ==========================================
+
+def find_stress_keywords(text):
+
+    words = set()
+
+    for keyword in STRESS_KEYWORDS:
+
+        pattern = r"\b" + re.escape(keyword) + r"\b"
+
+        if re.search(pattern, text, re.IGNORECASE):
+            words.add(keyword)
+
+    return words
+
+
+# ==========================================
+# MAIN COMPACT ENRICHMENT FUNCTION
+# ==========================================
+
 def generate_compact_enriched_text(text):
 
-    # Step 1: Reuse existing contextual interpretation
+    if not isinstance(text, str):
+        raise TypeError("Input must be a string.")
+
+    if not text.strip():
+        raise ValueError("Text cannot be empty.")
+
+    # Step 1: Generate detailed interpretation metadata
+
     result = generate_enriched_text(text)
 
     metadata = result["metadata"]
 
     context_phrases = []
 
-    # Step 2: Collect slang meanings
+    # Step 2: Collect selected slang meanings
+
     for item in metadata["slang_interpretations"]:
 
         meaning = item.get("selected_interpretation")
 
-        if meaning:
+        if meaning and meaning not in context_phrases:
+            context_phrases.append(meaning)
 
-            # Avoid overlapping general meanings
-            if "overwhelmed" in meaning.lower():
-                continue
+    # Step 3: Collect selected emoji meanings
 
-            if meaning not in context_phrases:
-                context_phrases.append(meaning)
-
-    # Step 3: Collect emoji meanings
     for item in metadata["emoji_interpretations"]:
 
         meaning = item.get("selected_interpretation")
 
-        if meaning:
+        if meaning and meaning not in context_phrases:
+            context_phrases.append(meaning)
 
-            if "overwhelmed" in meaning.lower():
-                continue
+    # Step 4: Detect academic stress directly from original text
 
-            if meaning not in context_phrases:
-                context_phrases.append(meaning)
+    matched_stress_keywords = find_stress_keywords(text)
 
-    # Step 4: Detect academic stress
-    stress_keywords = {
-        "exam", "exams", "test", "tests",
-        "assignment", "assignments",
-        "deadline", "deadlines",
-        "homework", "studying", "study"
-    }
+    if matched_stress_keywords:
 
-    matched_keywords = set()
-
-    for item in metadata["slang_interpretations"]:
-        matched_keywords.update(
-            word.lower()
-            for word in item.get("matched_keywords", [])
-        )
-
-    for item in metadata["emoji_interpretations"]:
-        matched_keywords.update(
-            word.lower()
-            for word in item.get("matched_keywords", [])
-        )
-
-    if matched_keywords.intersection(stress_keywords):
-        context_phrases.append("academic stress")
+        if "academic stress" not in context_phrases:
+            context_phrases.append("academic stress")
 
     # Step 5: Detect repeated emojis
+
     repeated_emojis = [
         emoji_character
         for emoji_character, count
@@ -72,9 +93,12 @@ def generate_compact_enriched_text(text):
     ]
 
     if repeated_emojis:
-        context_phrases.append("repeated emoji emphasis")
 
-    # Step 6: Generate compact text
+        if "repeated emoji emphasis" not in context_phrases:
+            context_phrases.append("repeated emoji emphasis")
+
+    # Step 6: Generate compact enriched text
+
     if context_phrases:
 
         compact_context = ", ".join(context_phrases)
@@ -84,7 +108,10 @@ def generate_compact_enriched_text(text):
         )
 
     else:
+
         compact_text = text
+
+    # Step 7: Return structured result
 
     return {
         "original_text": text,
